@@ -1,0 +1,152 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #fafafa;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+}
+
+.logo {
+    width: 175px;
+height: 47px;
+angle: 0 deg;
+opacity: 1;
+
+}
+
+.lang {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.lang img {
+  width: 18px;
+  margin-right: 6px;
+}
+
+.lang select {
+  border: none;
+  background: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.login-card {
+  background: #fff;
+  width: 330px;
+  padding: 35px 25px;
+  border-radius: 18px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.small-logo {
+  height: 18px;
+}
+
+.offer {
+  color: #ff6600;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0c1c60;
+  text-align: center;
+  margin: 10px 0 20px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  background: #f3f3f3;
+  border: none;
+  padding: 8px 0;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tabs button.active {
+  background: #0c1c60;
+  color: #fff;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box .eye {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+  color: #777;
+}
+
+.qr {
+  text-align: center;
+  font-size: 13px;
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.submit {
+  background-color: #ff8b61;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit:hover {
+  background-color: #ff7043;
+}
